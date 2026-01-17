@@ -1,7 +1,3 @@
-Absolutely! Here’s a **complete, polished README.md** for your RTSP Livestream Overlay Web Application — ready to paste into VS Code and submit:
-
----
-
 # RTSP Livestream Overlay Web Application
 
 ## Overview
